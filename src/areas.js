@@ -151,9 +151,9 @@ const OVERVIEW = area('overview', 'Overview', [{
     {
       type: 'agenda', span: 12, rows: 5, items: [
         { label: 'HR & Payroll', icon: 'Users', tab: 'hr/agenda', line: 'Executive summary, H1 highlights, FY27 focus areas' },
-        { label: 'Transformation', icon: 'Sparkles', tab: 'transformation/ai', line: 'Org Design platform, how it works and the HR transformation portfolio', who: 'Mohamed Nomani' },
-        { label: 'Analytics', icon: 'BarChart3', tab: 'analytics/analytics', line: '6 months in review and the data maturity curve', who: 'Dani Viljoen' },
-        { label: 'AI', icon: 'BrainCircuit', tab: 'ai/learned', line: 'What we learned, AI capability, path to value, governance and decisions', who: 'Mohamed and Dani' },
+        { label: 'Transformation', icon: 'Sparkles', tab: 'transformation/ai', line: 'Org Design platform, how it works and the HR transformation portfolio' },
+        { label: 'Analytics', icon: 'BarChart3', tab: 'analytics/analytics', line: '6 months in review and the data maturity curve' },
+        { label: 'AI', icon: 'BrainCircuit', tab: 'ai/learned', line: 'What we learned, AI capability, path to value, governance and decisions' },
       ],
     },
   ],
