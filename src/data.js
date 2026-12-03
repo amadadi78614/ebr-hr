@@ -531,7 +531,7 @@ const CONFIG = {
           "steps": [
             "Business problem",
             "Use case",
-            "Prove value (POC)",
+            "Prove value",
             "Select architecture",
             "Embed in workflow",
             "Measure outcome"
