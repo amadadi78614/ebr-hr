@@ -81,7 +81,7 @@ const AI_LEARNED = {
 }
 
 const AI_POC = {
-  id: 'poc', label: 'Enablement', owner: { name: 'Mohamed Nomani · Dani Viljoen', role: 'Capgemini Transformation and Analytics' }, title: 'The capability has been demonstrated. The next challenge is enterprise enablement.',
+  id: 'poc', label: 'AI capability', owner: { name: 'Mohamed Nomani · Dani Viljoen', role: 'Capgemini Transformation and Analytics' }, title: 'Our AI capability, and what it takes to enable it across Shared Services',
   blocks: [
     {
       type: 'arch', span: 8, rows: 7, title: 'From business problem to embedded intelligence, on Microsoft enterprise AI · click an outcome',
@@ -100,18 +100,18 @@ const AI_POC = {
     {
       type: 'cards', span: 4, rows: 7, cols: 1, list: true, title: 'Where we are',
       items: [
-        { icon: 'CheckCircle2', name: 'What we have demonstrated', line: 'Enterprise information and business logic on repeatable tasks', status: 'live', statusText: 'Done',
-          detail: { text: 'Practical AI development has shown the potential to apply enterprise information and business logic to specific, repeatable business tasks, moving beyond conventional personal AI productivity.' } },
+        { icon: 'CheckCircle2', name: 'What we can do', line: 'Apply enterprise information and business logic to repeatable tasks', status: 'live', statusText: 'Capability',
+          detail: { text: 'Capgemini can build AI that applies enterprise information and business logic to specific, repeatable business tasks, moving beyond conventional personal AI productivity.' } },
         { icon: 'Lightbulb', name: 'What we have learned', line: 'Adoption is paced by people, data and governance', status: 'complete', statusText: 'Learned',
           detail: { text: 'AI capability is advancing rapidly, but meaningful enterprise adoption is paced by stakeholder involvement, information dependencies, governance and workflow integration.' } },
         { icon: 'KeyRound', name: 'The hurdle we are clearing', line: 'Licences, approved environments, infrastructure', status: 'confirm', statusText: 'Hurdle',
-          detail: { text: 'Securing appropriate enterprise AI licensing, approved environments and fit-for-purpose infrastructure to move demonstrated capabilities towards operational deployment.', rows: [['Under way', 'Licence motivations · working directly with Microsoft · other routes to the right architecture']] } },
+          detail: { text: 'Securing appropriate enterprise AI licensing, approved environments and fit-for-purpose infrastructure to move our AI capability towards operational deployment.', rows: [['Under way', 'Licence motivations · working directly with Microsoft · other routes to the right architecture']] } },
         { icon: 'Building2', name: 'Working directly with Microsoft', line: 'Enterprise AI access and an approved environment', status: 'progress', statusText: 'In progress',
           detail: { text: 'One of several angles we are pursuing to put the right architecture in place for the practical AI projects across Shared Services, alongside licence motivations.', rows: [['With Microsoft', 'Enterprise AI tools and licences · an approved environment to prove capability safely'], ['Other routes', 'Hybrid or enterprise-contained where a use case needs it']] } },
       ],
     },
     {
-      type: 'tiles', span: 12, rows: 2, cols: 4, title: 'The value potential demonstrated',
+      type: 'tiles', span: 12, rows: 2, cols: 4, title: 'The value this capability can bring',
       items: [
         { label: 'Less time on manual, repeatable work', value: 'Reduced manual effort', tone: 'grey' },
         { label: 'The same rules applied every time', value: 'Consistent execution', tone: 'grey' },
@@ -153,7 +153,7 @@ const OVERVIEW = area('overview', 'Overview', [{
         { label: 'HR & Payroll', icon: 'Users', tab: 'hr/agenda', line: 'Executive summary, H1 highlights, FY27 focus areas' },
         { label: 'Transformation', icon: 'Sparkles', tab: 'transformation/ai', line: 'Org Design platform, how it works and the HR transformation portfolio', who: 'Mohamed Nomani' },
         { label: 'Analytics', icon: 'BarChart3', tab: 'analytics/analytics', line: '6 months in review and the data maturity curve', who: 'Dani Viljoen' },
-        { label: 'AI', icon: 'BrainCircuit', tab: 'ai/learned', line: 'What we learned, enablement, path to value, governance and decisions', who: 'Mohamed and Dani' },
+        { label: 'AI', icon: 'BrainCircuit', tab: 'ai/learned', line: 'What we learned, AI capability, path to value, governance and decisions', who: 'Mohamed and Dani' },
       ],
     },
   ],
