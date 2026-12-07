@@ -486,3 +486,8 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 .mat-bands{display:grid;gap:12px;flex-shrink:0}
 .mat-bands span{text-align:center;font-size:12px;font-weight:700;color:#4A5563;padding:6px;border-radius:999px;background:#EEF1F4}
 .mat-bands span.ai{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff}
+
+.ag-stats{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:46%}
+.ag-stats i{font-style:normal;font-size:14px;font-weight:700;color:var(--accent);background:#EAF4FB;border:1px solid #CFE5F4;padding:6px 14px;border-radius:999px;white-space:nowrap}
+.agenda.few .ag-row{max-height:none}
+@media (max-height:720px){.ag-stats i{font-size:12.5px;padding:5px 11px}}

@@ -455,12 +455,13 @@ function Maturity({ b }) {
 function Agenda({ b }) {
   return (
     <Card b={b} className="agenda-card">
-      <div className={'agenda' + (b.items.length > 7 ? ' many' : '')}>
+      <div className={'agenda' + (b.items.length > 7 ? ' many' : b.items.length <= 4 ? ' few' : '')}>
         {b.items.map((x, n) => (
           <a key={x.label} href={'#' + (x.tab.includes('/') || !b._d ? x.tab : b._d + '/' + x.tab)} className="ag-row" style={{ animationDelay: `${n * 110}ms` }}>
             <span className="ag-n">{String(n + 1).padStart(2, '0')}</span>
             <span className="ag-ico"><Icon name={x.icon} size={26} /></span>
             <span className="ag-txt"><b>{x.label}</b>{x.line && <small>{x.line}</small>}</span>
+            {x.stats && <span className="ag-stats">{x.stats.map(t => <i key={t}>{t}</i>)}</span>}
             {x.who && <span className="ag-who">{x.who}</span>}
             <Icons.ChevronRight size={22} className="ag-go" />
           </a>

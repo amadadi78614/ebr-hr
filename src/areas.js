@@ -17,30 +17,20 @@ const ANALYTICS = {
   id: 'analytics', label: '6 months in review', owner: DANI, title: '6 months in review: building a more reliable workforce decision layer',
   blocks: [
     {
-      type: 'cards', span: 4, cols: 1, list: true, title: 'Completed · click for detail',
+      type: 'cards', span: 12, rows: 5, cols: 3, title: 'Six HR analytics products · 2 completed, 1 in progress, 3 maintained · click for detail',
       items: [
-        { icon: 'UserSearch', name: 'HR talent dashboard', line: 'Deep insight into talent planning and succession', status: 'live', statusText: 'Completed',
-          detail: { text: 'Provides demographic and succession insight to identify workforce risks, critical-role coverage and successor readiness.' } },
-        { icon: 'GraduationCap', name: 'B-BBEE skills development', line: 'Control of compliance, no surprises', status: 'live', statusText: 'Completed',
-          detail: { text: 'Tracks training spend and participation against Skills Development targets to identify gaps early and protect scorecard performance.' } },
-      ],
-    },
-    {
-      type: 'cards', span: 4, cols: 1, list: true, title: 'In progress · click for detail',
-      items: [
-        { icon: 'Users', name: 'HR headcount report', line: 'Fast-track reporting cycles', status: 'progress',
-          detail: { text: 'Automates the CoE headcount report to replace manual compilation with a repeatable view by business unit, grade and employment type.' } },
-      ],
-    },
-    {
-      type: 'cards', span: 4, cols: 1, list: true, title: 'Maintained · protecting the analytical backbone',
-      items: [
+        { icon: 'UserSearch', name: 'HR talent dashboard', line: 'Talent planning and succession', status: 'live', statusText: 'Completed',
+          detail: { text: 'Demographic and succession insight to identify workforce risks, critical-role coverage and successor readiness.' } },
+        { icon: 'GraduationCap', name: 'B-BBEE skills development', line: 'Compliance control, no surprises', status: 'live', statusText: 'Completed',
+          detail: { text: 'Tracks training spend and participation against Skills Development targets to find gaps early and protect the scorecard.' } },
+        { icon: 'Users', name: 'HR headcount report', line: 'Fast-track reporting cycles', status: 'progress', statusText: 'In progress',
+          detail: { text: 'Automates the CoE headcount report: a repeatable view by business unit, grade and employment type, replacing manual compilation.' } },
         { icon: 'HeartPulse', name: 'Pensioners medical aid', line: 'Status and history in SharePoint', status: 'complete', statusText: 'Maintained',
-          detail: { text: 'Centralises current status and change history in SharePoint, improving query resolution, auditability and compliance.' } },
+          detail: { text: 'Current status and change history in one place, improving query resolution, auditability and compliance.' } },
         { icon: 'CalendarDays', name: 'Leave liability (LPA)', line: 'Accrued leave and its value', status: 'complete', statusText: 'Maintained',
-          detail: { text: 'Tracks accrued leave balances and their financial value to support month-end provisioning and proactive leave management.' } },
+          detail: { text: 'Accrued leave balances and their financial value, supporting month-end provisioning and proactive leave management.' } },
         { icon: 'Mail', name: 'HRO mailbox monitoring', line: 'Volumes, response times, backlog', status: 'complete', statusText: 'Maintained',
-          detail: { text: 'Monitors query volumes, response times and outstanding items to expose backlogs and improve employee service accountability.' } },
+          detail: { text: 'Query volumes, response times and outstanding items, exposing backlogs and improving employee service accountability.' } },
       ],
     },
   ],
@@ -150,10 +140,10 @@ const OVERVIEW = area('overview', 'Overview', [{
     tab('summary').blocks.find(b => b.type === 'hero'),
     {
       type: 'agenda', span: 12, rows: 5, items: [
-        { label: 'HR & Payroll', icon: 'Users', tab: 'hr/agenda', line: 'Executive summary, H1 highlights, FY27 focus areas' },
-        { label: 'Transformation', icon: 'Sparkles', tab: 'transformation/ai', line: 'Org Design platform, how it works and the HR transformation portfolio' },
-        { label: 'Analytics', icon: 'BarChart3', tab: 'analytics/analytics', line: '6 months in review and the data maturity curve' },
-        { label: 'AI', icon: 'BrainCircuit', tab: 'ai/learned', line: 'What we learned, AI capability, path to value, governance and decisions' },
+        { label: 'HR & Payroll', icon: 'Users', tab: 'hr/agenda', line: 'Executive summary, H1 highlights, FY27 focus areas', stats: ['99%+ accuracy', 'R199m monthly'] },
+        { label: 'Transformation', icon: 'Sparkles', tab: 'transformation/ai', line: 'Org Design platform and the HR transformation portfolio', stats: ['Org Design', '5 initiatives'] },
+        { label: 'Analytics', icon: 'BarChart3', tab: 'analytics/analytics', line: '6 months in review and the data maturity curve', stats: ['6 products', 'Data maturity'] },
+        { label: 'AI', icon: 'BrainCircuit', tab: 'ai/learned', line: 'What we learned, AI capability, path to value, governance and decisions', stats: ['AI capability', '3 decisions'] },
       ],
     },
   ],

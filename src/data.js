@@ -23,19 +23,22 @@ const CONFIG = {
               "label": "Executive summary",
               "icon": "BadgeCheck",
               "tab": "summary",
-              "line": "99%+ payroll accuracy · R199m paid monthly · 98% of queries resolved in target"
+              "line": "Payroll, queries and the core HR work done every month",
+              "stats": ["99%+ accuracy", "R199m monthly", "98% in target"]
             },
             {
               "label": "H1 highlights",
               "icon": "Star",
               "tab": "delivery",
-              "line": "Four platforms and policies delivered, with payroll unaffected"
+              "line": "Four platforms and policies delivered, with payroll unaffected",
+              "stats": ["Consortium allowance", "Genesys Cloud", "Fiori ESS"]
             },
             {
               "label": "FY27 focus areas",
               "icon": "Target",
               "tab": "focus",
-              "line": "Six priorities, anchored on EC and ECP going live on 1 March 2027"
+              "line": "Six priorities, anchored on EC and ECP going live",
+              "stats": ["6 priorities", "Go-live 1 March 2027"]
             },
             {
               "label": "Analytics",
@@ -355,7 +358,7 @@ const CONFIG = {
         {
           "type": "arch",
           "span": 8,
-          "rows": 6,
+          "rows": 4,
           "title": "Org Design platform · how it works · click an outcome",
           "sources": [
             {
@@ -446,31 +449,45 @@ const CONFIG = {
             {
               "icon": "Network",
               "name": "Org Design platform",
+              "line": "Replaces Nakisa · built on Employee Central",
               "status": "progress",
               "statusText": "In design"
             },
             {
               "icon": "Cpu",
               "name": "EC and ECP testing support",
+              "line": "UAT and parallel runs for 1 March 2027",
               "status": "progress"
             },
             {
               "icon": "ShieldCheck",
               "name": "Payroll Control Center rules",
+              "line": "Automated checks on every pay run",
               "status": "planned"
             },
             {
               "icon": "MessageSquare",
               "name": "HR policy advisor",
+              "line": "Answers from Telkom policy, with sources",
               "status": "proposed",
               "statusText": "Proposed use case"
             },
             {
               "icon": "FileBadge",
               "name": "Certificate of service",
+              "line": "Self-service, generated on request",
               "status": "planned"
             }
           ]
+        },
+        {
+          type: 'tiles', span: 8, rows: 2, cols: 4, title: 'What the platform will change',
+          items: [
+            { value: 'One org chart', label: 'Drawn live from Employee Central', tone: 'grey' },
+            { value: 'Positions visible', label: 'Filled and vacant, by unit and grade', tone: 'grey' },
+            { value: 'Governed changes', label: 'Model a restructure, then approve it', tone: 'grey' },
+            { value: 'Nakisa replaced', label: 'One tool fewer to maintain', tone: 'grey' },
+          ],
         }
       ]
     },
