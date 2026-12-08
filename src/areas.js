@@ -7,7 +7,7 @@ const DANI = { name: 'Dani Viljoen', role: 'Capgemini Analytics' }
 
 const HRP = {
   ...HR, key: 'hr', domain: 'HR & Payroll',
-  tabs: HR.tabs.filter(t => !MOVED.includes(t.id)).map(t => ({
+  tabs: HR.tabs.filter(t => !MOVED.includes(t.id) && t.id !== 'agenda').map(t => ({
     ...t,
     blocks: t.blocks.map(b => b.type === 'agenda' ? { ...b, items: b.items.filter(x => !MOVED.includes(x.tab)) } : b),
   })),
@@ -117,16 +117,16 @@ const AI_PATH = {
   blocks: [
     { type: 'image', span: 8, title: 'How we propose to progress · executive sponsorship requested', src: '/ai-path.png', alt: 'Path from business problem to measured outcome, with the two sponsorship asks' },
     {
-      type: 'cards', span: 4, cols: 1, list: true, title: 'HR AI propositions · SAP first, payroll safe',
+      type: 'cards', span: 4, cols: 1, list: true, title: 'HR AI propositions',
       items: [
-        { icon: 'ShieldCheck', name: 'Payroll Control Center rules', line: 'Foundation · automated payroll checks', status: 'planned', statusText: 'With EC/ECP',
-          detail: { text: 'Rules, alerts and controls on every payroll run, going live with EC and ECP on 1 March 2027.' } },
-        { icon: 'MessageSquare', name: 'SAP Joule for HR', line: 'Near-term · generative help inside SAP', status: 'planned', statusText: 'Near-term',
-          detail: { text: 'Generative assistance in SuccessFactors once EC is live, inside the controls Telkom already has.' } },
-        { icon: 'BookOpen', name: 'HR policy advisor', line: 'Answers from Telkom policy, with sources', status: 'proposed', statusText: 'Use case',
+        { icon: 'Users', name: 'Workforce intelligence', line: 'Decision intelligence', status: 'planned', statusText: 'Use case',
+          detail: { text: 'Workforce insight from headcount, cost and movement data to support people decisions across Telkom and Openserve.' } },
+        { icon: 'UserSearch', name: 'Talent planning', line: 'Decision intelligence', status: 'planned', statusText: 'Use case',
+          detail: { text: 'Succession, critical-role coverage and skills gaps surfaced early, building on the HR talent dashboard.' } },
+        { icon: 'BookOpen', name: 'HR policy advisor', line: 'Process intelligence', status: 'planned', statusText: 'Use case',
           detail: { text: 'Employees and HR agents ask policy questions and get cited answers; a person handles anything sensitive.' } },
-        { icon: 'Bot', name: 'SAP agents', line: 'Explore · only after controls are proven', status: 'planned', statusText: 'Explore',
-          detail: { text: 'Agents for routine HR transactions, explored only after the permissions audit and readiness gates.' } },
+        { icon: 'Workflow', name: 'Employee self-service and workflow', line: 'Autonomous operations', status: 'planned', statusText: 'Later',
+          detail: { text: 'Routine employee requests handled end to end in the workflow, with people approving each decision.' } },
       ],
     },
   ],
@@ -140,7 +140,7 @@ const OVERVIEW = area('overview', 'Overview', [{
     tab('summary').blocks.find(b => b.type === 'hero'),
     {
       type: 'agenda', span: 12, rows: 5, items: [
-        { label: 'HR & Payroll', icon: 'Users', tab: 'hr/agenda', line: 'Executive summary, H1 highlights, FY27 focus areas', stats: ['99%+ accuracy', 'R199m monthly'] },
+        { label: 'HR & Payroll', icon: 'Users', tab: 'hr/summary', line: 'Executive summary, H1 highlights, FY27 focus areas', stats: ['99%+ accuracy', 'R199m monthly'] },
         { label: 'Transformation', icon: 'Sparkles', tab: 'transformation/ai', line: 'Org Design platform and the HR transformation portfolio', stats: ['Org Design', '5 initiatives'] },
         { label: 'Analytics', icon: 'BarChart3', tab: 'analytics/analytics', line: '6 months in review and the data maturity curve', stats: ['6 products', 'Data maturity'] },
         { label: 'AI', icon: 'BrainCircuit', tab: 'ai/learned', line: 'What we learned, AI capability, path to value, governance and decisions', stats: ['AI capability', '3 decisions'] },

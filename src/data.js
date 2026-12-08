@@ -88,7 +88,7 @@ const CONFIG = {
             {
               "value": "R199m",
               "label": "Paid every month",
-              "sub": "6,118 employees · Telkom and Openserve"
+              "sub": "More than 6,000 employees · Telkom and Openserve"
             },
             {
               "value": "4,630",
@@ -295,9 +295,9 @@ const CONFIG = {
               "line": "Delimit third-party deductions",
               "status": "progress",
               "detail": {
-                "text": "Delimit third-party deductions and keep only statutory deductions (PAYE, UIF and others) in payroll."
+                "text": "Delimit third-party deductions as of 31 December 2026, keeping only statutory deductions (PAYE, UIF and others) in payroll."
               },
-              "foot": "Keep only statutory deductions (PAYE, UIF) in payroll"
+              "foot": "Delimit third-party deductions as of 31 December 2026"
             },
             {
               "icon": "Users",
